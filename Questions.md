@@ -1,1 +1,1 @@
-Welche Fragen wollen wir in der E-Mail verschicken?
+What Questions should we ask in the e-mail?
