@@ -1,0 +1,2 @@
+![grafik](https://user-images.githubusercontent.com/116208721/232248207-a7a55e09-adc5-4a85-83a5-66f57f86fd4e.png)
+https://stackoverflow.com/questions/159720/what-is-the-naming-convention-in-python-for-variable-and-function
