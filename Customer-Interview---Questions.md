@@ -16,7 +16,9 @@ What Questions should we ask in the e-mail?
 14. What is your opinion on prioritizing the requirements? On what should we focus first? What are must-haves, what nice-to-haves?
 15. Are there other things we should know?
 
-Answer:I would like to have a program where I have a menu for loading data, can specify which analysis I want to run and in the end get the results nicely presented. Right now I have my data as already aligned BAM files but in the future I may also get unaligned FASTQ files (from time to time someone already runs velocyto for me and then I just get loom or h5ad files). I’m not a programmer, so I don’t know any specifics but my colleagues always talk about anndata, velocyto (apparently kallisto or dropEst are alternatives) and scvelo. 
+Answer:
+
+I would like to have a program where I have a menu for loading data, can specify which analysis I want to run and in the end get the results nicely presented. Right now I have my data as already aligned BAM files but in the future I may also get unaligned FASTQ files (from time to time someone already runs velocyto for me and then I just get loom or h5ad files). I’m not a programmer, so I don’t know any specifics but my colleagues always talk about anndata, velocyto (apparently kallisto or dropEst are alternatives) and scvelo. 
 
 Analysis which I want to run as soon possible are spliced/unspliced proportions, number of genes which are usable for velocity analysis, how well the model assumptions hold, a statistical evaluation of the computed velocities (mean, median, covariance, box plots), a nice looking visualisation of the velocity field (see attached), the identification of clusters and their velocity and an analysis of pseudotime. 
 
