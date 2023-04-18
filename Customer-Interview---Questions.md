@@ -39,4 +39,6 @@ Most important for me is that I can run an analysis on this data myself as soon 
 For now it is difficult to prioritize above issues and I would try to addess these all with equal importance.
 
 As for the software name, we can run with a name of your choice for now and decide on a final name in the end!
+
+[Anhang](file:///C:/Users/raffa/Downloads/Corporate%20Design%20UKT-1.pdf)
  
