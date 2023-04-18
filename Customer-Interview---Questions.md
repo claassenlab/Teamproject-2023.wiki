@@ -42,6 +42,7 @@ As for the software name, we can run with a name of your choice for now and deci
 
 
  
-[Corporate Design UKT-1.pdf](https:/
-![pastedImage(1)](https://user-images.githubusercontent.com/116198748/232869776-32fa91c2-698a-4112-b0f4-b8107f77829f.png)
-/github.com/claassenlab/Teamproject-2023/files/11265099/Corporate.Design.UKT-1.pdf)
+![pastedImage(1)](https://user-images.githubusercontent.com/116198748/232870011-8f9083a5-e603-4f66-857b-e4c875f47a15.png)
+
+
+[Corporate Design UKT-1.pdf](https://github.com/claassenlab/Teamproject-2023/files/11265112/Corporate.Design.UKT-1.pdf)
