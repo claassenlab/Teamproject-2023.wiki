@@ -1,5 +1,12 @@
 Because there is only one user class for the program, the "as a User i want" is implied.
 
+**Setup**
+
+1. Basic python project setup (maybe like this: https://martinheinz.dev/blog/14 or this https://bodo-schoenfeld.de/projektstruktur-python/)
+2. Add Prerequisites.
+3. Automated Testing.
+4. Formatting check.
+
 **UI**
 
 1. A frame for the display and the buttons, to use the program easily.
@@ -12,7 +19,7 @@ Because there is only one user class for the program, the "as a User i want" is 
 
 **Data Manipulation**
 
-1. I want to count the number of dimensions.
+1. I want to count the number of dimensions of a point.
 2. I want to access the value of a single dimension of a point of data.
 3. I want to exclude a dimension from the visualization.
 4. I want to determine the average of the values of a dimension across all points of data.
