@@ -18,6 +18,9 @@
 * As a user I want a window, to get a nice visual representation of the results. 4
 * As a user I want clear error messages in case anything goes wrong. 3
 * As a user I want to run analysis on spliced/unspliced proportions. 4
+
+---END OF SPRINT 1---
+
 * As a user I want to know which how many genes are usable for velocity analysis. 5
 * As a user I want to be informed about how well the model assumptions hold. 4
 * As a user I want to compute the velocity estimates. 6
