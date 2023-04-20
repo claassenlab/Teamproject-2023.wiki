@@ -1,5 +1,6 @@
 | Sprint ID | Sprint duration | Product Owner  | Scrum Master  |
 |---|---|---|---|
-| 1 | xx.04 - xx.xx  | Raffael  | Finn  |
-|   |   |   |   |
-|   |   |   |   |
+| 1 | 21.04. - 12.05.  | Raffael  | Finn  |
+| 2 |   |   |   |
+| 3 |   |   |   |
+| 4 |   |   |   |
