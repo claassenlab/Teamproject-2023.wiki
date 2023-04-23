@@ -21,3 +21,6 @@ In addition, all test files in the `tests` folder will be run by `pytest`. For t
 
 ### Tests
 Make sure to create tests frequently, not only for values, but also for checking the robustness and compilation of the program. Create your own files and functions to keep the project structured and name them `test...`.
+
+### .gitignore
+Please only add the relevant files to the staging area and commit only them. If there are folders and files which are created by the IDE or which are irrelevant for the public repository, do not commit them. Edit the `.gitignore` file so that git ignores them.
